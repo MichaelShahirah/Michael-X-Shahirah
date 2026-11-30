@@ -55,7 +55,7 @@ export const DEFAULT_WEDDING_DATA = {
         // Table 3 (Bride Side)
         { id: "g18", name: "Tengku Aidan", pax: 1, tableId: "t3", group: "Bride's Side", seatNote: "Seat 1", dietary: "Halal" },
         { id: "g19", name: "Sharifuddin’s family", pax: 5, tableId: "t3", group: "Bride's Side", seatNote: "Seats 2–6", dietary: "Halal" },
-        { id: "g20", name: "Wan Nabilah", pax: 2, tableId: "t3", group: "Bride's Side", seatNote: "Seats 7–8", dietary: "Halal" },
+        { id: "g20", name: "Wan Nabilah", pax: 3, tableId: "t3", group: "Bride's Side", seatNote: "Seats 7–8", dietary: "Halal" },
         { id: "g21", name: "Arianna", pax: 1, tableId: "t3", group: "Bride's Side", seatNote: "Seat 9", dietary: "Halal" },
 
         // Table 4 (Groom Side)
@@ -73,7 +73,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t6", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
 
         // Table 7 (Groom Side)
-        { id: "g30", name: "Mac Nanai Sumo Boni", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g30", name: "Mac Nanai Sumo Boni", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
         { id: "g31", name: "Dzulfaiz", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 2–5", dietary: "Halal" },
 
         // Table 8 (Groom Side)
@@ -96,7 +96,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g42", name: "Kawan Mummy Lawyer", pax: 1, tableId: "t11", group: "Groom's Side", seatNote: "Seat 10", dietary: "Halal" },
 
         // Table 12 (Groom Side)
-        { id: "g43", name: "Somba Jon", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g43", name: "Uncle Jon", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
         { id: "g44", name: "Aunty Teteng & Nok Ni", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2–3", dietary: "Halal" },
         { id: "g45", name: "Dalox", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
         { id: "g46", name: "Daring", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 6", dietary: "Halal" },
