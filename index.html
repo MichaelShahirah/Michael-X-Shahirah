@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Wedding Seat Planner & Event Companion</title>
+
+    <!-- Tailwind CSS (CDN) + theme config -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/tailwind.config.js"></script>
+
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- App styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col items-center justify-start sm:py-4 selection:bg-blush-300 selection:text-burgundy-950">
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="fixed bottom-4 left-1/2 -translate-x-1/2 z-[60] flex flex-col gap-2 w-[90%] max-w-[390px] pointer-events-none"></div>
+
+    <!-- Mobile-First App Shell -->
+    <div class="w-full max-w-[440px] min-h-screen sm:min-h-[840px] bg-burgundy-800 sm:rounded-[2.25rem] sm:border sm:border-blush-300/20 sm:shadow-2xl flex flex-col overflow-hidden relative">
+
+        <!-- Header Area -->
+        <header class="pt-9 pb-3 px-5 relative overflow-hidden">
+            <!-- Top-Left Corner Filigree & Monogram -->
+            <div class="pointer-events-none select-none absolute top-4 left-4 w-20 h-20 opacity-45" aria-hidden="true">
+                <svg viewBox="0 0 80 80" class="w-full h-full">
+                    <path d="M 4 56 L 4 14 Q 4 4 14 4 L 56 4" fill="none" stroke="#E6C27A" stroke-width="1.2" />
+                    <path d="M 10 42 L 10 16 Q 10 10 16 10 L 42 10" fill="none" stroke="#E5A3AF" stroke-width="0.8" stroke-dasharray="2 2" />
+                    <circle cx="4" cy="4" r="2.2" fill="#E6C27A" />
+                    <path d="M 18 18 L 21 15 L 24 18 L 21 21 Z" fill="none" stroke="#E6C27A" stroke-width="0.9" />
+                    <text x="27" y="34" font-family="'Playfair Display', serif" font-style="italic" font-size="13" fill="#F2C7CE" opacity="0.7">M</text>
+                </svg>
+            </div>
+
+            <!-- Top-Right Corner Filigree & Monogram -->
+            <div class="pointer-events-none select-none absolute top-4 right-4 w-20 h-20 opacity-45" aria-hidden="true">
+                <svg viewBox="0 0 80 80" class="w-full h-full">
+                    <path d="M 76 56 L 76 14 Q 76 4 66 4 L 24 4" fill="none" stroke="#E6C27A" stroke-width="1.2" />
+                    <path d="M 70 42 L 70 16 Q 70 10 64 10 L 38 10" fill="none" stroke="#E5A3AF" stroke-width="0.8" stroke-dasharray="2 2" />
+                    <circle cx="76" cy="4" r="2.2" fill="#E6C27A" />
+                    <path d="M 62 18 L 59 15 L 56 18 L 59 21 Z" fill="none" stroke="#E6C27A" stroke-width="0.9" />
+                    <text x="53" y="34" text-anchor="end" font-family="'Playfair Display', serif" font-style="italic" font-size="13" fill="#F2C7CE" opacity="0.7">S</text>
+                </svg>
+            </div>
+
+            <!-- Couple Names & Date/Venue -->
+            <div class="text-center mb-6 relative z-10">
+                <span class="block text-[10px] uppercase tracking-[0.28em] text-champagne-400/80 font-semibold mb-2">
+                    Wedding Reception
+                </span>
+                <h1 id="header-couple-names" class="text-3xl sm:text-4xl font-serif italic font-bold text-white tracking-wide leading-snug space-y-1.5">
+                    <span class="block">Michael Calvin</span>
+                    <span class="block text-2xl sm:text-3xl text-blush-200">&amp;</span>
+                    <span class="block">Raja Shahirah</span>
+                </h1>
+                <p class="text-xs sm:text-[13px] italic font-serif text-blush-200 mt-3">
+                    <span id="header-wedding-date">December 05, 2026</span> &bull; <span id="header-venue-name">Ballroom 2 -3</span>
+                </p>
+            </div>
+
+            <!-- Pill-Segmented Navigation Bar (5 tabs) -->
+            <nav class="bg-blush-300 rounded-full p-1 flex items-center justify-between shadow-inner relative z-10">
+                <button onclick="switchTab('seat')" data-tab="seat" class="nav-tab nav-tab-active">Seat</button>
+                <button onclick="switchTab('floor')" data-tab="floor" class="nav-tab">Floor Plan</button>
+                <button onclick="switchTab('tentative')" data-tab="tentative" class="nav-tab">Tentative</button>
+                <button onclick="switchTab('menu')" data-tab="menu" class="nav-tab">Menu</button>
+                <button onclick="switchTab('photo')" data-tab="photo" class="nav-tab">Photo</button>
+            </nav>
+        </header>
+
+        <!-- Main Scrollable Phone Viewport -->
+        <main class="flex-1 px-5 pt-2 pb-8 overflow-y-auto">
+
+            <!-- ===================================================== -->
+            <!-- SECTION 1: SEAT FINDER & A–Z GUEST DIRECTORY          -->
+            <!-- ===================================================== -->
+            <section id="section-seat" class="tab-section space-y-4">
+                <div class="relative pt-1">
+                    <div class="flex items-center gap-2.5 border-b border-blush-300/35 focus-within:border-blush-200 pb-2.5 transition">
+                        <i data-lucide="search" class="w-4 h-4 text-blush-300/75 shrink-0"></i>
+                        <input
+                            type="text"
+                            id="seat-search-input"
+                            oninput="handleSeatSearch(this.value)"
+                            placeholder="Search your name..."
+                            autocomplete="off"
+                            class="w-full bg-transparent font-serif italic text-lg text-white placeholder:text-blush-200/50 focus:outline-none"
+                        />
+                        <button id="clear-search-btn" onclick="clearSeatSearch()" class="hidden text-blush-300 hover:text-white p-1">
+                            <i data-lucide="x" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Personalized Digital Seating Pass -->
+                <div id="guest-seat-pass" class="hidden bg-blush-50 text-burgundy-950 rounded-2xl p-4 shadow-xl border border-blush-300/60 space-y-3"></div>
+
+                <!-- Guest Directory Header + A–Z Filter Bar -->
+                <div class="space-y-2.5 pt-1">
+                    <div class="flex items-center justify-between text-[11px] tracking-wider uppercase text-blush-200/75 font-semibold">
+                        <span>Guest Directory</span>
+                        <span id="guest-directory-count" class="normal-case font-medium text-blush-200">0 guests</span>
+                    </div>
+                    <div id="az-filter-bar" class="flex items-center gap-1.5 overflow-x-auto az-scrollbar pb-2"></div>
+                </div>
+
+                <div id="guest-directory-list" class="divide-y divide-blush-300/15"></div>
+            </section>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 2: INTERACTIVE FLOOR PLAN                     -->
+            <!-- ===================================================== -->
+            <section id="section-floor" class="tab-section hidden space-y-4">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h2 class="text-2xl font-serif italic font-bold text-white">Reception Floor Plan</h2>
+                        <p class="text-xs text-blush-200/75">Tap any table to see who is seated there.</p>
+                    </div>
+                    <span class="text-[11px] px-2.5 py-1 rounded-full bg-burgundy-900/80 border border-blush-300/20 text-blush-200 font-medium">
+                        20 Tables
+                    </span>
+                </div>
+
+                <div class="bg-burgundy-950/60 border border-blush-300/20 rounded-2xl p-3 shadow-lg space-y-2.5">
+                    <div class="flex items-center justify-between text-[10px] text-blush-200/75 px-1">
+                        <div class="flex items-center gap-3">
+                            <span class="flex items-center gap-1.5">
+                                <span class="inline-block w-2.5 h-2.5 rounded-full bg-burgundy-800 border border-blush-300/50"></span> Table
+                            </span>
+                            <span class="flex items-center gap-1.5">
+                                <span class="inline-block w-2.5 h-2.5 rounded-full bg-blush-100 border border-champagne-400"></span> Selected / Yours
+                            </span>
+                        </div>
+                        <span class="italic font-serif text-blush-300/80">Tap to inspect</span>
+                    </div>
+
+                    <div id="floor-plan-svg-wrapper" class="w-full rounded-xl overflow-hidden border border-blush-300/15 bg-burgundy-950"></div>
+                    <div id="floor-quick-pills" class="flex items-center gap-1.5 overflow-x-auto az-scrollbar pt-1 pb-1.5"></div>
+                </div>
+
+                <div id="table-detail-drawer" class="bg-blush-50 text-burgundy-950 rounded-2xl p-4 shadow-xl border border-blush-300/60">
+                    <div id="table-detail-content"></div>
+                </div>
+            </section>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 3: TENTATIVE (SCHEDULE)                       -->
+            <!-- ===================================================== -->
+            <section id="section-tentative" class="tab-section hidden space-y-4">
+                <div>
+                    <h2 class="text-2xl font-serif italic font-bold text-white">Order of Events</h2>
+                    <p class="text-xs text-blush-200/80">Evening schedule and special moments.</p>
+                </div>
+                <div id="tentative-timeline-list" class="relative pl-5 border-l-2 border-blush-300/50 space-y-4 py-1"></div>
+            </section>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 4: DIGITAL MENU                               -->
+            <!-- ===================================================== -->
+            <section id="section-menu" class="tab-section hidden space-y-4">
+                <div>
+                    <h2 class="text-2xl font-serif italic font-bold text-white">Reception Menu</h2>
+                    <p class="text-xs text-blush-200/80">100% Halal-certified celebratory banquet.</p>
+                </div>
+                <div id="menu-courses-container" class="space-y-4"></div>
+            </section>
+
+            <!-- ===================================================== -->
+            <!-- SECTION 5: PHOTO – SHARED MOMENTS (Google Drive)      -->
+            <!-- ===================================================== -->
+            <section id="section-photo" class="tab-section hidden space-y-4">
+                <div class="flex items-start justify-between gap-3">
+                    <div>
+                        <h2 class="text-2xl font-serif italic font-bold text-white">Shared Moments</h2>
+                        <p class="text-xs text-blush-200/80">Snap, share &amp; relive the night together.</p>
+                    </div>
+                    <button id="photo-refresh-btn" class="p-2 rounded-full bg-burgundy-900/80 border border-blush-300/20 text-blush-200 hover:text-white shrink-0" aria-label="Refresh gallery">
+                        <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+                <!-- Not-configured notice (shown until the Apps Script URL is set) -->
+                <div id="photo-setup-notice" class="hidden bg-burgundy-900/80 border border-champagne-500/40 rounded-2xl p-4 text-xs text-blush-100 leading-relaxed">
+                    <p class="font-semibold text-champagne-400 mb-1 flex items-center gap-1.5">
+                        <i data-lucide="alert-circle" class="w-3.5 h-3.5"></i> Photo sharing isn't connected yet
+                    </p>
+                    Paste your Google Apps Script web-app URL into <code class="text-blush-200">js/config.js</code> to enable uploads (see README).
+                </div>
+
+                <!-- Upload Card -->
+                <div id="photo-upload-card" class="bg-blush-50 text-burgundy-950 rounded-2xl p-4 shadow-xl border border-blush-300/60 space-y-3">
+                    <input type="file" id="photo-file-input" accept="image/*" multiple class="hidden" />
+
+                    <label for="photo-file-input" id="photo-dropzone" class="flex flex-col items-center justify-center gap-1.5 py-5 rounded-xl border-2 border-dashed border-blush-300 bg-white/70 hover:bg-white cursor-pointer transition text-center">
+                        <span class="w-11 h-11 rounded-full bg-burgundy-800 text-white flex items-center justify-center shadow">
+                            <i data-lucide="camera" class="w-5 h-5"></i>
+                        </span>
+                        <span class="font-serif italic font-bold text-lg text-burgundy-900">Share a moment</span>
+                        <span class="text-[11px] text-burgundy-600">Tap to take a photo or choose from your gallery</span>
+                    </label>
+
+                    <div id="photo-preview-strip" class="hidden flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+                    <div class="space-y-2">
+                        <input id="photo-uploader-name" type="text" maxlength="60" placeholder="Your name"
+                            class="w-full px-3 py-2.5 rounded-xl bg-white border border-blush-200 text-sm text-burgundy-950 placeholder:text-burgundy-600/50 focus:outline-none focus:border-burgundy-600" />
+                        <textarea id="photo-caption" rows="2" maxlength="200" placeholder="Say something about this moment (optional)"
+                            class="w-full px-3 py-2.5 rounded-xl bg-white border border-blush-200 text-sm text-burgundy-950 placeholder:text-burgundy-600/50 focus:outline-none focus:border-burgundy-600 resize-none"></textarea>
+                        <input id="photo-event-code" type="text" maxlength="40" placeholder="Event code (on your table card)"
+                            class="hidden w-full px-3 py-2.5 rounded-xl bg-white border border-blush-200 text-sm text-burgundy-950 placeholder:text-burgundy-600/50 focus:outline-none focus:border-burgundy-600" />
+                    </div>
+
+                    <div id="photo-upload-progress" class="hidden space-y-1.5">
+                        <div class="h-1.5 rounded-full bg-blush-200 overflow-hidden">
+                            <div id="photo-progress-bar" class="h-full bg-burgundy-700 transition-all duration-300" style="width:0%"></div>
+                        </div>
+                        <p id="photo-progress-text" class="text-[11px] text-burgundy-700 text-center">Uploading…</p>
+                    </div>
+
+                    <button id="photo-upload-btn" disabled
+                        class="w-full py-3 rounded-xl bg-burgundy-800 hover:bg-burgundy-900 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-semibold flex items-center justify-center gap-2 shadow transition">
+                        <i data-lucide="upload-cloud" class="w-4 h-4"></i>
+                        <span id="photo-upload-btn-label">Share Moment</span>
+                    </button>
+                </div>
+
+                <!-- Gallery -->
+                <div class="space-y-2.5 pt-1">
+                    <div class="flex items-center justify-between text-[11px] tracking-wider uppercase text-blush-200/75 font-semibold">
+                        <span class="flex items-center gap-1.5">
+                            Gallery
+                            <span id="photo-live-dot" class="hidden normal-case tracking-normal items-center gap-1 text-[10px] text-champagne-400">
+                                <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 animate-pulse"></span> Live
+                            </span>
+                        </span>
+                        <span id="photo-count" class="normal-case font-medium text-blush-200">0 photos</span>
+                    </div>
+                    <div id="photo-gallery-grid" class="grid grid-cols-2 gap-2"></div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Photo Lightbox -->
+    <div id="photo-lightbox" class="hidden fixed inset-0 z-50 bg-burgundy-950/95 backdrop-blur-sm flex flex-col" role="dialog" aria-modal="true">
+        <div class="flex items-center justify-between px-4 pt-4 pb-2 text-blush-100">
+            <span id="lightbox-counter" class="text-xs text-blush-200/80"></span>
+            <div class="flex items-center gap-1">
+                <a id="lightbox-download" href="#" target="_blank" rel="noopener" class="p-2 rounded-full hover:bg-white/10" aria-label="Download">
+                    <i data-lucide="download" class="w-5 h-5"></i>
+                </a>
+                <button id="lightbox-close" class="p-2 rounded-full hover:bg-white/10" aria-label="Close">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+        </div>
+        <div id="lightbox-stage" class="flex-1 relative flex items-center justify-center px-2 min-h-0">
+            <button id="lightbox-prev" class="absolute left-2 z-10 p-2 rounded-full bg-black/30 text-white hover:bg-black/50" aria-label="Previous">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="" class="max-h-full max-w-full object-contain rounded-lg shadow-2xl" />
+            <button id="lightbox-next" class="absolute right-2 z-10 p-2 rounded-full bg-black/30 text-white hover:bg-black/50" aria-label="Next">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+        </div>
+        <div class="px-5 pt-3 pb-6 text-center max-w-[440px] mx-auto w-full">
+            <p id="lightbox-name" class="font-serif italic font-bold text-lg text-white"></p>
+            <p id="lightbox-caption" class="text-sm text-blush-100 mt-0.5"></p>
+            <p id="lightbox-time" class="text-[11px] text-blush-300/80 mt-1"></p>
+        </div>
+    </div>
+
+    <!-- Main Application (ES modules) -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
