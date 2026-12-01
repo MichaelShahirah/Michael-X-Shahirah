@@ -62,7 +62,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g22", name: "Jim Jalin", pax: 3, tableId: "t4", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
         { id: "g23", name: "Aunty Atey", pax: 3, tableId: "t4", group: "Groom's Side", seatNote: "Seats 4–6", dietary: "Halal" },
         { id: "g24", name: "Elisya Jim", pax: 1, tableId: "t4", group: "Groom's Side", seatNote: "Seats 7", dietary: "Halal" },
-        { id: "g25", name: "Erica Jim", pax: 1, tableId: "t4", group: "Groom's Side", seatNote: "Seats 7", dietary: "Halal" },
+        { id: "g25", name: "Erica Jim", pax: 1, tableId: "t4", group: "Groom's Side", seatNote: "Seats 8", dietary: "Halal" },
 
         // Table 5 (Groom Side)
         { id: "g26", name: "Corrina Jack", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
@@ -73,8 +73,8 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t6", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
 
         // Table 7 (Groom Side)
-        { id: "g30", name: "Mac Nanai Sumo Boni", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g31", name: "Dzulfaiz", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 2–5", dietary: "Halal" },
+        { id: "g30", name: "Mac Nanai Mark Boni", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 1 - 4", dietary: "Halal" },
+        { id: "g31", name: "Dzulfaiz", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8 ", dietary: "Halal" },
 
         // Table 8 (Groom Side)
         { id: "g32", name: "Jill Beon", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
