@@ -73,7 +73,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t6", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
 
         // Table 7 (Groom Side)
-        { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1, dietary: "Halal" },
+        { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
         { id: "g69", name: "Joanna Michelle Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
         { id: "g70", name: "Mark Anthony Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
         { id: "g71", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
