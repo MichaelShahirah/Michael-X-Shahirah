@@ -145,7 +145,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "s1", time: "6:00 PM - 7:00 PM", title: "Guest Arrival", desc: "" },
         { id: "s2", time: "7:00 PM - 7:05 PM", title: "Entrance of The Family", desc: "Groom's family/siblings Bride's family/siblings" },
         { id: "s3", time: "7:05 PM - 7:10 PM", title: "Grand Bridal Entrance", desc: "Michael & Raja Shahirah enter via Ballroom 2 along the bridal runway to the Stage." },
-        { id: "s4", time: "7:10 PM - 7:15 PM", title: "Dancer Performance", desc: "Performance from MSU College dancer team" },
+        { id: "s4", time: "7:10 PM - 7:15 PM", title: "Dancer Performance", desc: "Performance from Sarawak Art Legacy" },
         { id: "s5", time: "7:20 PM - 7:30 PM", title: "Slideshow", desc: "Bride and Groom Biography and Love Story" },
         { id: "s6", time: "7:30 PM - 7:40 PM", title: "Speeches", desc: "Heartfelt toasts from Groom's family." },
         { id: "s7", time: "7:40 PM - 7:45 PM", title: "Blessing Prayer", desc: "" },
