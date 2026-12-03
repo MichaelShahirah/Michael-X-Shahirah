@@ -32,7 +32,7 @@ export const DEFAULT_WEDDING_DATA = {
         // Table VIP
         { id: "g1", name: "Michael Calvin Lanyau", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g2", name: "Raja Shahirah Binti Raja Iskandar ", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
-        { id: "g3", name: "Babai & Nenek", pax: 2, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
+        { id: "g3", name: "Mr & Mrs Juang", pax: 2, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g4", name: "Jobelly Anak Juang", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g5", name: "Raja Noor Zamira", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g6", name: "Raja Iskandar Raja Mukhtaruddin", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
@@ -41,9 +41,9 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g9", name: "Sharifuddin", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
 
         // Table 1 (Groom Side)
-        { id: "g10", name: "Aunty Nita", pax: 4, tableId: "t1", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
-        { id: "g11", name: "Aunty Wawa", pax: 3, tableId: "t1", group: "Groom's Side", seatNote: "Seats 5–7", dietary: "Halal" },
-        { id: "g12", name: "Apai Pem & Indai Pem", pax: 2, tableId: "t1", group: "Groom's Side", seatNote: "Seats 8–9", dietary: "Halal" },
+        { id: "g10", name: "Anita Anak Lai", pax: 4, tableId: "t1", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
+        { id: "g11", name: "Barbara Robert Lai", pax: 3, tableId: "t1", group: "Groom's Side", seatNote: "Seats 5–7", dietary: "Halal" },
+        { id: "g12", name: "Mr & Mrs Dr Kennedy", pax: 2, tableId: "t1", group: "Groom's Side", seatNote: "Seats 8–9", dietary: "Halal" },
 
         // Table 2 (Bride Side)
         { id: "g13", name: "Puteri Sophia", pax: 2, tableId: "t2", group: "Bride's Side", seatNote: "Seats 1–2", dietary: "Halal" },
@@ -60,21 +60,24 @@ export const DEFAULT_WEDDING_DATA = {
 
         // Table 4 (Groom Side)
         { id: "g22", name: "Jim Jalin", pax: 3, tableId: "t4", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
-        { id: "g23", name: "Aunty Atey", pax: 3, tableId: "t4", group: "Groom's Side", seatNote: "Seats 4–6", dietary: "Halal" },
+        { id: "g23", name: "Aunty Atey @ Olivia", pax: 3, tableId: "t4", group: "Groom's Side", seatNote: "Seats 4–6", dietary: "Halal" },
         { id: "g24", name: "Elisya Jim", pax: 1, tableId: "t4", group: "Groom's Side", seatNote: "Seats 7", dietary: "Halal" },
         { id: "g25", name: "Erica Jim", pax: 1, tableId: "t4", group: "Groom's Side", seatNote: "Seats 8", dietary: "Halal" },
 
         // Table 5 (Groom Side)
         { id: "g26", name: "Corrina Jack", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
         { id: "g27", name: "Kartini Jack", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 4–6", dietary: "Halal" },
-        { id: "g28", name: "Aunty Nolly", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 7–9", dietary: "Halal" },
+        { id: "g28", name: "Nolly Juang", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 7–9", dietary: "Halal" },
 
         // Table 6 (Groom Side)
         { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t6", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
 
         // Table 7 (Groom Side)
-        { id: "g30", name: "Mac Nanai Mark Boni", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 1 - 4", dietary: "Halal" },
-        { id: "g31", name: "Dzulfaiz", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8 ", dietary: "Halal" },
+        { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1, dietary: "Halal" },
+        { id: "g69", name: "Joanna Michelle Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
+        { id: "g70", name: "Mark Anthony Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
+        { id: "g71", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
+        { id: "g31", name: "Dzulfaiz & Family ", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8 ", dietary: "Halal" },
 
         // Table 8 (Groom Side)
         { id: "g32", name: "Jill Beon", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
@@ -87,16 +90,16 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g37", name: "Mosem Sinde", pax: 4, tableId: "t9", group: "Groom's Side", seatNote: "Seats 7–10", dietary: "Halal" },
 
         // Table 10 (Groom Side)
-        { id: "g38", name: "Uncle Eddy", pax: 7, tableId: "t10", group: "Groom's Side", seatNote: "Seats 1–7", dietary: "Halal" },
-        { id: "g39", name: "Aunty Ani", pax: 3, tableId: "t10", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
+        { id: "g38", name: "Edward Juang", pax: 7, tableId: "t10", group: "Groom's Side", seatNote: "Seats 1–7", dietary: "Halal" },
+        { id: "g39", name: "Rohani Juang", pax: 3, tableId: "t10", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
 
         // Table 11 (Groom Side)
         { id: "g40", name: "Annikie John", pax: 5, tableId: "t11", group: "Groom's Side", seatNote: "Seats 1–5", dietary: "Halal" },
         { id: "g41", name: "Suzzy", pax: 4, tableId: "t11", group: "Groom's Side", seatNote: "Seats 6–9", dietary: "Halal" },
-        { id: "g42", name: "Kawan Mummy Lawyer", pax: 1, tableId: "t11", group: "Groom's Side", seatNote: "Seat 10", dietary: "Halal" },
+        { id: "g42", name: "Teresa Udam", pax: 1, tableId: "t11", group: "Groom's Side", seatNote: "Seat 10", dietary: "Halal" },
 
         // Table 12 (Groom Side)
-        { id: "g43", name: "Uncle Jon", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g43", name: "Johnkey Juang", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
         { id: "g44", name: "Aunty Teteng & Nok Ni", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2–3", dietary: "Halal" },
         { id: "g45", name: "Dalox", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
         { id: "g46", name: "Daring", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 6", dietary: "Halal" },
@@ -107,9 +110,9 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g69", name: "Molly", pax: 8, tableId: "t13", group: "Groom's Side", seatNote: "Seats 1–8", dietary: "Halal" },
 
         // Table 14 (Groom Side)
-        { id: "g49", name: "Sasut", pax: 3, tableId: "t14", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
+        { id: "g49", name: "Tessalonika", pax: 3, tableId: "t14", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
         { id: "g50", name: "Miranda FIL/MIL", pax: 2, tableId: "t14", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
-        { id: "g51", name: "Dadut", pax: 5, tableId: "t14", group: "Groom's Side", seatNote: "Seats 6–10", dietary: "Halal" },
+        { id: "g51", name: "Myleesa Clara ", pax: 5, tableId: "t14", group: "Groom's Side", seatNote: "Seats 6–10", dietary: "Halal" },
 
         // Table 15 (Groom Side)
         { id: "g52", name: "Bulex Gumeb", pax: 4, tableId: "t15", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
@@ -139,7 +142,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g68", name: "Awang Amerul", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 10", dietary: "Halal" }
     ],
     tentative: [
-        { id: "s1", time: "5:30 PM - 7:00 PM", title: "Guest Arrival", desc: "" },
+        { id: "s1", time: "6:00 PM - 7:00 PM", title: "Guest Arrival", desc: "" },
         { id: "s2", time: "7:00 PM - 7:05 PM", title: "Entrance of The Family", desc: "Groom's family/siblings Bride's family/siblings" },
         { id: "s3", time: "7:05 PM - 7:10 PM", title: "Grand Bridal Entrance", desc: "Michael & Raja Shahirah enter via Ballroom 2 along the bridal runway to the Stage." },
         { id: "s4", time: "7:10 PM - 7:15 PM", title: "Dancer Performance", desc: "Performance from MSU College dancer team" },
