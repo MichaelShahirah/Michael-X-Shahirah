@@ -31,7 +31,7 @@ export const DEFAULT_WEDDING_DATA = {
     guests: [
         // Table VIP
         { id: "g1", name: "Michael Calvin Lanyau", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
-        { id: "g2", name: "Raja Shahirah Binti Raja Iskandar ", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
+        { id: "g2", name: "Raja Shahirah Binti Raja Iskandar", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g3", name: "Mr & Mrs Juang", pax: 2, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g4", name: "Jobelly Anak Juang", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
         { id: "g5", name: "Raja Noor Zamira", pax: 1, tableId: "tvip", group: "VIP", seatNote: "", dietary: "Halal" },
@@ -74,72 +74,72 @@ export const DEFAULT_WEDDING_DATA = {
 
         // Table 7 (Groom Side)
         { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g69", name: "Joanna Michelle Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
-        { id: "g70", name: "Mark Anthony Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
-        { id: "g71", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
-        { id: "g31", name: "Dzulfaiz & Family ", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8 ", dietary: "Halal" },
+        { id: "g31", name: "Joanna Michelle Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
+        { id: "g32", name: "Mark Anthony Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
+        { id: "g33", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
+        { id: "g34", name: "Dzulfaiz & Family", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8", dietary: "Halal" },
 
         // Table 8 (Groom Side)
-        { id: "g32", name: "Jill Beon", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
-        { id: "g33", name: "Mr Beon & Family", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 5–8", dietary: "Halal" },
-        { id: "g34", name: "Noeb & Angel", pax: 2, tableId: "t8", group: "Groom's Side", seatNote: "Seats 9–10", dietary: "Halal" },
+        { id: "g35", name: "Jill Beon", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
+        { id: "g36", name: "Mr Beon & Family", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 5–8", dietary: "Halal" },
+        { id: "g37", name: "Noeb & Angel", pax: 2, tableId: "t8", group: "Groom's Side", seatNote: "Seats 9–10", dietary: "Halal" },
 
         // Table 9 (Groom Side)
-        { id: "g35", name: "Driver Tikes", pax: 2, tableId: "t9", group: "Groom's Side", seatNote: "Seats 1–2", dietary: "Halal" },
-        { id: "g36", name: "Tikes", pax: 4, tableId: "t9", group: "Groom's Side", seatNote: "Seats 3–6", dietary: "Halal" },
-        { id: "g37", name: "Mosem Sinde", pax: 4, tableId: "t9", group: "Groom's Side", seatNote: "Seats 7–10", dietary: "Halal" },
+        { id: "g38", name: "Driver Tikes", pax: 2, tableId: "t9", group: "Groom's Side", seatNote: "Seats 1–2", dietary: "Halal" },
+        { id: "g39", name: "Tikes", pax: 4, tableId: "t9", group: "Groom's Side", seatNote: "Seats 3–6", dietary: "Halal" },
+        { id: "g40", name: "Mosem Sinde", pax: 4, tableId: "t9", group: "Groom's Side", seatNote: "Seats 7–10", dietary: "Halal" },
 
         // Table 10 (Groom Side)
-        { id: "g38", name: "Edward Juang", pax: 7, tableId: "t10", group: "Groom's Side", seatNote: "Seats 1–7", dietary: "Halal" },
-        { id: "g39", name: "Rohani Juang", pax: 3, tableId: "t10", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
+        { id: "g41", name: "Edward Juang", pax: 7, tableId: "t10", group: "Groom's Side", seatNote: "Seats 1–7", dietary: "Halal" },
+        { id: "g42", name: "Rohani Juang", pax: 3, tableId: "t10", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
 
         // Table 11 (Groom Side)
-        { id: "g40", name: "Annikie John", pax: 5, tableId: "t11", group: "Groom's Side", seatNote: "Seats 1–5", dietary: "Halal" },
-        { id: "g41", name: "Suzzy", pax: 4, tableId: "t11", group: "Groom's Side", seatNote: "Seats 6–9", dietary: "Halal" },
-        { id: "g42", name: "Teresa Udam", pax: 1, tableId: "t11", group: "Groom's Side", seatNote: "Seat 10", dietary: "Halal" },
+        { id: "g43", name: "Annikie John", pax: 5, tableId: "t11", group: "Groom's Side", seatNote: "Seats 1–5", dietary: "Halal" },
+        { id: "g44", name: "Suzzy", pax: 4, tableId: "t11", group: "Groom's Side", seatNote: "Seats 6–9", dietary: "Halal" },
+        { id: "g45", name: "Teresa Udam", pax: 1, tableId: "t11", group: "Groom's Side", seatNote: "Seat 10", dietary: "Halal" },
 
         // Table 12 (Groom Side)
-        { id: "g43", name: "Johnkey Juang", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g44", name: "Aunty Teteng & Nok Ni", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2–3", dietary: "Halal" },
-        { id: "g45", name: "Dalox", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
-        { id: "g46", name: "Daring", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 6", dietary: "Halal" },
-        { id: "g47", name: "Puan Tandi", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 7", dietary: "Halal" },
-        { id: "g48", name: "Garlin & Fam", pax: 3, tableId: "t12", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
+        { id: "g46", name: "Johnkey Juang", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g47", name: "Aunty Teteng & Nok Ni", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2–3", dietary: "Halal" },
+        { id: "g48", name: "Dalox", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
+        { id: "g49", name: "Daring", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 6", dietary: "Halal" },
+        { id: "g50", name: "Puan Tandi", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 7", dietary: "Halal" },
+        { id: "g51", name: "Garlin & Fam", pax: 3, tableId: "t12", group: "Groom's Side", seatNote: "Seats 8–10", dietary: "Halal" },
 
         // Table 13 (Groom Side)
-        { id: "g69", name: "Molly", pax: 8, tableId: "t13", group: "Groom's Side", seatNote: "Seats 1–8", dietary: "Halal" },
+        { id: "g52", name: "Molly", pax: 8, tableId: "t13", group: "Groom's Side", seatNote: "Seats 1–8", dietary: "Halal" },
 
         // Table 14 (Groom Side)
-        { id: "g49", name: "Tessalonika", pax: 3, tableId: "t14", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
-        { id: "g50", name: "Miranda FIL/MIL", pax: 2, tableId: "t14", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
-        { id: "g51", name: "Myleesa Clara ", pax: 5, tableId: "t14", group: "Groom's Side", seatNote: "Seats 6–10", dietary: "Halal" },
+        { id: "g53", name: "Tessalonika", pax: 3, tableId: "t14", group: "Groom's Side", seatNote: "Seats 1–3", dietary: "Halal" },
+        { id: "g54", name: "Miranda FIL/MIL", pax: 2, tableId: "t14", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
+        { id: "g55", name: "Myleesa Clara", pax: 5, tableId: "t14", group: "Groom's Side", seatNote: "Seats 6–10", dietary: "Halal" },
 
         // Table 15 (Groom Side)
-        { id: "g52", name: "Bulex Gumeb", pax: 4, tableId: "t15", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
-        { id: "g53", name: "Leonard Gumeb", pax: 6, tableId: "t15", group: "Groom's Side", seatNote: "Seats 5–10", dietary: "Halal" },
+        { id: "g56", name: "Bulex Gumeb", pax: 4, tableId: "t15", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
+        { id: "g57", name: "Leonard Gumeb", pax: 6, tableId: "t15", group: "Groom's Side", seatNote: "Seats 5–10", dietary: "Halal" },
 
         // Table 16
-        { id: "g54", name: "Nicholes Bugik", pax: 8, tableId: "t16", group: "Guest", seatNote: "Seats 1–8", dietary: "Halal" },
+        { id: "g58", name: "Nicholes Bugik", pax: 8, tableId: "t16", group: "Guest", seatNote: "Seats 1–8", dietary: "Halal" },
 
         // Table 17
-        { id: "g55", name: "Stewerd Abba", pax: 5, tableId: "t17", group: "Guest", seatNote: "Seats 1–5", dietary: "Halal" },
-        { id: "g56", name: "Angelyn Adoi", pax: 5, tableId: "t17", group: "Guest", seatNote: "Seats 6–10", dietary: "Halal" },
+        { id: "g59", name: "Stewerd Abba", pax: 5, tableId: "t17", group: "Guest", seatNote: "Seats 1–5", dietary: "Halal" },
+        { id: "g60", name: "Angelyn Adoi", pax: 5, tableId: "t17", group: "Guest", seatNote: "Seats 6–10", dietary: "Halal" },
 
         // Table 18
-        { id: "g57", name: "Debbie Choo", pax: 8, tableId: "t18", group: "Guest", seatNote: "Seats 1–8", dietary: "Halal" },
-        { id: "g58", name: "Edmund Choo", pax: 2, tableId: "t18", group: "Guest", seatNote: "Seats 9–10", dietary: "Halal" },
+        { id: "g61", name: "Debbie Choo", pax: 8, tableId: "t18", group: "Guest", seatNote: "Seats 1–8", dietary: "Halal" },
+        { id: "g62", name: "Edmund Choo", pax: 2, tableId: "t18", group: "Guest", seatNote: "Seats 9–10", dietary: "Halal" },
 
         // Table 19
-        { id: "g59", name: "Salwen Ernest", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g60", name: "Jeremy Jalong", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 2", dietary: "Halal" },
-        { id: "g61", name: "Fazil Adha", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 3", dietary: "Halal" },
-        { id: "g62", name: "Nur Qurratu ' Ain", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 4", dietary: "Halal" },
-        { id: "g63", name: "Otniel Cliff", pax: 1, tableId: "t19", group: "Mark's Friend", seatNote: "Seat 5", dietary: "Halal" },
-        { id: "g64", name: "Ting Chung Hwa", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 6", dietary: "Halal" },
-        { id: "g65", name: "Wan Mohammad Haris", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 7", dietary: "Halal" },
-        { id: "g66", name: "Mohd Nazmi Safudin", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 8", dietary: "Halal" },
-        { id: "g67", name: "Mohammad Faiq", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 9", dietary: "Halal" },
-        { id: "g68", name: "Awang Amerul", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 10", dietary: "Halal" }
+        { id: "g63", name: "Salwen Ernest", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g64", name: "Jeremy Jalong", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 2", dietary: "Halal" },
+        { id: "g65", name: "Fazil Adha", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 3", dietary: "Halal" },
+        { id: "g66", name: "Nur Qurratu ' Ain", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 4", dietary: "Halal" },
+        { id: "g67", name: "Otniel Cliff", pax: 1, tableId: "t19", group: "Mark's Friend", seatNote: "Seat 5", dietary: "Halal" },
+        { id: "g68", name: "Ting Chung Hwa", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 6", dietary: "Halal" },
+        { id: "g69", name: "Wan Mohammad Haris", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 7", dietary: "Halal" },
+        { id: "g70", name: "Mohd Nazmi Safudin", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 8", dietary: "Halal" },
+        { id: "g71", name: "Mohammad Faiq", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 9", dietary: "Halal" },
+        { id: "g72", name: "Awang Amerul", pax: 1, tableId: "t19", group: "Mark's Friends", seatNote: "Seat 10", dietary: "Halal" }
     ],
     tentative: [
         { id: "s1", time: "6:00 PM - 7:00 PM", title: "Guest Arrival", desc: "" },
