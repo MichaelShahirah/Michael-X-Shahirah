@@ -69,15 +69,15 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g27", name: "Kartini Jack", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 4–6", dietary: "Halal" },
         { id: "g28", name: "Nolly Juang", pax: 3, tableId: "t5", group: "Groom's Side", seatNote: "Seats 7–9", dietary: "Halal" },
 
-        // Table 6 (Groom Side)
-        { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t6", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
-
         // Table 7 (Groom Side)
-        { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g31", name: "Joanna Michelle Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
-        { id: "g32", name: "Mark Anthony Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
-        { id: "g33", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t7", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
-        { id: "g34", name: "Dzulfaiz & Family", pax: 4, tableId: "t7", group: "Groom's Side", seatNote: "Seats 5 - 8", dietary: "Halal" },
+        { id: "g29", name: "Suzy Baie", pax: 10, tableId: "t7", group: "Groom's Side", seatNote: "Seats 1–10", dietary: "Halal" },
+
+        // Table 6 (Groom Side)
+        { id: "g30", name: "Macmillan Christopher", pax: 1, tableId: "t6", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
+        { id: "g31", name: "Joanna Michelle Christopher", pax: 1, tableId: "t6", group: "Groom's Side", seatNote: "Seat 2", dietary: "Halal" },
+        { id: "g32", name: "Mark Anthony Christopher", pax: 1, tableId: "t6", group: "Groom's Side", seatNote: "Seat 3", dietary: "Halal" },
+        { id: "g33", name: "Joseph Bonaventure Dillon Christopher", pax: 1, tableId: "t6", group: "Groom's Side", seatNote: "Seats 4", dietary: "Halal" },
+        { id: "g34", name: "Dzulfaiz & Family", pax: 4, tableId: "t6", group: "Groom's Side", seatNote: "Seats 5 - 8", dietary: "Halal" },
 
         // Table 8 (Groom Side)
         { id: "g35", name: "Jill Beon", pax: 4, tableId: "t8", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
