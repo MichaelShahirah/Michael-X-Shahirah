@@ -302,27 +302,33 @@ window.viewGuestOnFloorPlan = function(tableId) {
 };
 
 // =========================================================
-// 3. INTERACTIVE FLOOR PLAN (MINIMALIST BALLROOM LAYOUT)
+// 3. INTERACTIVE FLOOR PLAN (BALANCED BALLROOM LAYOUT)
 // =========================================================
 const BALLROOM_COORDS = {
-    "tvip": { x: 835, y: 412, r: 52 },
-    "t1":   { x: 645, y: 360, r: 27 },
-    "t2":   { x: 645, y: 246, r: 27 },
-    "t3":   { x: 645, y: 162, r: 27 },
-    "t4":   { x: 515, y: 162, r: 27 },
-    "t5":   { x: 515, y: 246, r: 27 },
-    "t6":   { x: 515, y: 406, r: 27 },
-    "t7":   { x: 645, y: 452, r: 27 },
-    "t8":   { x: 515, y: 486, r: 27 },
-    "t9":   { x: 385, y: 365, r: 27 },
-    "t10":  { x: 385, y: 246, r: 27 },
-    "t11":  { x: 385, y: 162, r: 27 },
-    "t12":  { x: 385, y: 458, r: 27 },
-    "t13":  { x: 268, y: 412, r: 27 },
-    "t14":  { x: 265, y: 246, r: 27 },
-    "t15":  { x: 265, y: 162, r: 27 },
+    "tvip": { x: 830, y: 415, r: 52 },
+
+    // Upper Section (4 evenly spaced columns of 2 tables)
+    "t3":   { x: 646, y: 162, r: 27 },
+    "t2":   { x: 646, y: 246, r: 27 },
+    "t4":   { x: 520, y: 162, r: 27 },
+    "t5":   { x: 520, y: 246, r: 27 },
+    "t11":  { x: 394, y: 162, r: 27 },
+    "t10":  { x: 394, y: 246, r: 27 },
+    "t15":  { x: 268, y: 162, r: 27 },
+    "t14":  { x: 268, y: 246, r: 27 },
+
+    // Lower Section (clean symmetric rows aligned with top columns)
+    "t1":   { x: 646, y: 368, r: 27 },
+    "t7":   { x: 646, y: 462, r: 27 },
+    "t6":   { x: 520, y: 368, r: 27 },
+    "t8":   { x: 520, y: 462, r: 27 },
+    "t9":   { x: 394, y: 368, r: 27 },
+    "t12":  { x: 394, y: 462, r: 27 },
+    "t13":  { x: 268, y: 415, r: 27 },
+
+    // Left Wing Column (4 evenly spaced tables)
     "t16":  { x: 115, y: 166, r: 27 },
-    "t17":  { x: 115, y: 252, r: 27 },
+    "t17":  { x: 115, y: 256, r: 27 },
     "t18":  { x: 115, y: 348, r: 27 },
     "t19":  { x: 115, y: 438, r: 27 }
 };
