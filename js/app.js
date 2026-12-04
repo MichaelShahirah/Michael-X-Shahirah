@@ -305,7 +305,7 @@ window.viewGuestOnFloorPlan = function(tableId) {
 // 3. INTERACTIVE FLOOR PLAN (BALANCED BALLROOM LAYOUT)
 // =========================================================
 const BALLROOM_COORDS = {
-    "tvip": { x: 830, y: 415, r: 52 },
+    "tvip": { x: 830, y: 416, r: 52 },
 
     // Upper Section (4 evenly spaced columns of 2 tables)
     "t3":   { x: 646, y: 162, r: 27 },
@@ -317,14 +317,14 @@ const BALLROOM_COORDS = {
     "t15":  { x: 268, y: 162, r: 27 },
     "t14":  { x: 268, y: 246, r: 27 },
 
-    // Lower Section (clean symmetric rows aligned with top columns)
-    "t1":   { x: 646, y: 368, r: 27 },
+    // Lower Section (Table 6 aligned horizontally with Table 13, Table 8 lower)
+    "t1":   { x: 646, y: 360, r: 27 },
     "t7":   { x: 646, y: 462, r: 27 },
-    "t6":   { x: 520, y: 368, r: 27 },
-    "t8":   { x: 520, y: 462, r: 27 },
-    "t9":   { x: 394, y: 368, r: 27 },
+    "t6":   { x: 520, y: 416, r: 27 },
+    "t8":   { x: 520, y: 486, r: 27 },
+    "t9":   { x: 394, y: 360, r: 27 },
     "t12":  { x: 394, y: 462, r: 27 },
-    "t13":  { x: 268, y: 415, r: 27 },
+    "t13":  { x: 268, y: 416, r: 27 },
 
     // Left Wing Column (4 evenly spaced tables)
     "t16":  { x: 115, y: 166, r: 27 },
