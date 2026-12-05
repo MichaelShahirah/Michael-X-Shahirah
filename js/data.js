@@ -100,7 +100,7 @@ export const DEFAULT_WEDDING_DATA = {
 
         // Table 12 (Groom Side)
         { id: "g46", name: "Johnkey Juang", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 1", dietary: "Halal" },
-        { id: "g47", name: "Aunty Teteng & Nok Ni", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2–3", dietary: "Halal" },
+        { id: "g47", name: "Aunty Teteng ", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seats 2", dietary: "Halal" },
         { id: "g48", name: "Dalox", pax: 2, tableId: "t12", group: "Groom's Side", seatNote: "Seats 4–5", dietary: "Halal" },
         { id: "g49", name: "Daring", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 6", dietary: "Halal" },
         { id: "g50", name: "Puan Tandi", pax: 1, tableId: "t12", group: "Groom's Side", seatNote: "Seat 7", dietary: "Halal" },
