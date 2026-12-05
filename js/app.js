@@ -302,35 +302,35 @@ window.viewGuestOnFloorPlan = function(tableId) {
 };
 
 // =========================================================
-// 3. INTERACTIVE FLOOR PLAN (SLIM FOYER & BALANCED LAYOUT)
+// 3. INTERACTIVE FLOOR PLAN (SQUARE BALLROOM LAYOUT)
 // =========================================================
 const BALLROOM_COORDS = {
-    "tvip": { x: 830, y: 420, r: 52 },
+    "tvip": { x: 790, y: 525, r: 52 },
 
-    // Upper Section (4 evenly spaced columns of 2 tables)
-    "t3":   { x: 646, y: 146, r: 27 },
-    "t2":   { x: 646, y: 232, r: 27 },
-    "t4":   { x: 520, y: 146, r: 27 },
-    "t5":   { x: 520, y: 232, r: 27 },
-    "t11":  { x: 394, y: 146, r: 27 },
-    "t10":  { x: 394, y: 232, r: 27 },
-    "t15":  { x: 268, y: 146, r: 27 },
-    "t14":  { x: 268, y: 232, r: 27 },
+    // Upper Staggered Section
+    "t15":  { x: 345, y: 155, r: 27 },
+    "t14":  { x: 345, y: 268, r: 27 },
+    "t11":  { x: 455, y: 210, r: 27 },
+    "t10":  { x: 455, y: 325, r: 27 },
+    "t4":   { x: 565, y: 155, r: 27 },
+    "t5":   { x: 565, y: 268, r: 27 },
+    "t2":   { x: 565, y: 345, r: 27 },
+    "t3":   { x: 675, y: 215, r: 27 },
 
-    // Lower Section (Table 6 aligned horizontally with Table 13, generous room for Table 8)
-    "t1":   { x: 646, y: 354, r: 27 },
-    "t7":   { x: 646, y: 476, r: 27 },
-    "t6":   { x: 520, y: 420, r: 27 },
-    "t8":   { x: 520, y: 500, r: 27 },
-    "t9":   { x: 394, y: 354, r: 27 },
-    "t12":  { x: 394, y: 476, r: 27 },
-    "t13":  { x: 268, y: 420, r: 27 },
+    // Lower Diamond Section
+    "t9":   { x: 455, y: 455, r: 27 },
+    "t1":   { x: 675, y: 455, r: 27 },
+    "t13":  { x: 345, y: 525, r: 27 },
+    "t6":   { x: 565, y: 555, r: 27 },
+    "t12":  { x: 455, y: 595, r: 27 },
+    "t7":   { x: 675, y: 595, r: 27 },
+    "t8":   { x: 565, y: 670, r: 27 },
 
     // Left Wing Column (4 evenly spaced tables)
-    "t16":  { x: 115, y: 150, r: 27 },
-    "t17":  { x: 115, y: 248, r: 27 },
-    "t18":  { x: 115, y: 348, r: 27 },
-    "t19":  { x: 115, y: 448, r: 27 }
+    "t16":  { x: 125, y: 205, r: 27 },
+    "t17":  { x: 125, y: 330, r: 27 },
+    "t18":  { x: 125, y: 460, r: 27 },
+    "t19":  { x: 125, y: 590, r: 27 }
 };
 
 function getTableSvgPosition(table, fallbackIdx) {
@@ -394,49 +394,49 @@ function renderFloorPlan() {
     }).join("");
 
     wrapper.innerHTML = `
-        <svg viewBox="0 0 1000 620" class="w-full h-auto block select-none" role="img" aria-label="Minimalist Reception Ballroom Floor Plan">
-            <rect x="0" y="0" width="1000" height="620" fill="#25060C" />
+        <svg viewBox="0 0 920 760" class="w-full h-auto block select-none" role="img" aria-label="Minimalist Square Reception Ballroom Floor Plan">
+            <rect x="0" y="0" width="920" height="760" fill="#25060C" />
 
             <!-- Top: Slim Back Area -->
-            <rect x="10" y="10" width="980" height="54" rx="10" fill="#320A12" stroke="rgba(229,163,175,0.22)" stroke-width="1.5" />
-            <text x="455" y="37" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="16" letter-spacing="6" fill="rgba(249,228,231,0.55)">BACK AREA</text>
+            <rect x="10" y="10" width="900" height="52" rx="10" fill="#320A12" stroke="rgba(229,163,175,0.22)" stroke-width="1.5" />
+            <text x="450" y="36" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="15" letter-spacing="6" fill="rgba(249,228,231,0.55)">BACK AREA</text>
 
-            <!-- Expanded Main Ballroom Perimeter -->
-            <rect x="10" y="72" width="980" height="476" rx="12" fill="#2E0910" stroke="rgba(229,163,175,0.28)" stroke-width="1.5" />
+            <!-- Square Main Ballroom Perimeter -->
+            <rect x="10" y="70" width="900" height="630" rx="12" fill="#2E0910" stroke="rgba(229,163,175,0.28)" stroke-width="1.5" />
 
             <!-- Minimalist Top Doors -->
-            <text x="208" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.5)">DOOR</text>
-            <line x1="168" y1="72" x2="248" y2="72" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
+            <text x="235" y="53" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.5)">DOOR</text>
+            <line x1="195" y1="70" x2="275" y2="70" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
 
-            <text x="668" y="54" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.5)">DOOR</text>
-            <line x1="628" y1="72" x2="708" y2="72" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
+            <text x="645" y="53" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.5)">DOOR</text>
+            <line x1="605" y1="70" x2="685" y2="70" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
 
             <!-- Minimalist P.A System -->
-            <rect x="782" y="84" width="120" height="36" rx="8" fill="#420D17" stroke="rgba(229,163,175,0.3)" stroke-width="1.2" />
-            <text x="842" y="102" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="13" letter-spacing="1" fill="#F2C7CE">P.A SYSTEM</text>
+            <rect x="745" y="82" width="120" height="36" rx="8" fill="#420D17" stroke="rgba(229,163,175,0.3)" stroke-width="1.2" />
+            <text x="805" y="100" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="13" letter-spacing="1" fill="#F2C7CE">P.A SYSTEM</text>
 
             <!-- Minimalist STAGE (Right Side) -->
-            <rect x="932" y="218" width="50" height="184" rx="10" fill="#420D17" stroke="#E6C27A" stroke-width="1.5" />
-            <text x="957" y="310" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 957 310)" font-family="'Playfair Display', serif" font-style="italic" font-weight="700" font-size="20" letter-spacing="6" fill="#FDF5F6">STAGE</text>
+            <rect x="854" y="290" width="48" height="190" rx="10" fill="#420D17" stroke="#E6C27A" stroke-width="1.5" />
+            <text x="878" y="385" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 878 385)" font-family="'Playfair Display', serif" font-style="italic" font-weight="700" font-size="20" letter-spacing="6" fill="#FDF5F6">STAGE</text>
 
             <!-- Minimalist L-Shaped Bridal Walkway -->
-            <path d="M 208 514 L 208 292 L 758 292" fill="none" stroke="rgba(229,163,175,0.14)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M 208 514 L 208 292 L 758 292" fill="none" stroke="rgba(230,194,122,0.35)" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 245 676 L 245 395 L 725 395" fill="none" stroke="rgba(229,163,175,0.14)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 245 676 L 245 395 L 725 395" fill="none" stroke="rgba(230,194,122,0.35)" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round" stroke-linejoin="round" />
 
             <!-- Bottom: Slim Ballroom Foyer -->
-            <rect x="10" y="556" width="980" height="54" rx="10" fill="#320A12" stroke="rgba(229,163,175,0.22)" stroke-width="1.5" />
-            <text x="465" y="584" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="16" letter-spacing="6" fill="rgba(249,228,231,0.55)">BALLROOM FOYER</text>
+            <rect x="10" y="706" width="900" height="44" rx="10" fill="#320A12" stroke="rgba(229,163,175,0.22)" stroke-width="1.5" />
+            <text x="455" y="729" text-anchor="middle" dominant-baseline="central" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="15" letter-spacing="6" fill="rgba(249,228,231,0.55)">BALLROOM FOYER</text>
 
             <!-- Bottom Doors: Ballroom 2 & Ballroom 3 -->
-            <line x1="168" y1="548" x2="248" y2="548" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
-            <text x="208" y="573" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.65)">Ballroom 2</text>
+            <line x1="205" y1="700" x2="285" y2="700" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
+            <text x="245" y="723" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.65)">Ballroom 2</text>
 
-            <line x1="628" y1="548" x2="708" y2="548" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
-            <text x="668" y="573" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.65)">Ballroom 3</text>
+            <line x1="605" y1="700" x2="685" y2="700" stroke="#E5A3AF" stroke-width="3" stroke-linecap="round" />
+            <text x="645" y="723" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1" fill="rgba(249,228,231,0.65)">Ballroom 3</text>
 
             <!-- Bottom Right: Toilet -->
-            <line x1="984" y1="564" x2="984" y2="602" stroke="#E5A3AF" stroke-width="2.5" stroke-linecap="round" />
-            <text x="956" y="583" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 956 583)" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="12" letter-spacing="1.5" fill="rgba(249,228,231,0.55)">TOILET</text>
+            <line x1="904" y1="712" x2="904" y2="744" stroke="#E5A3AF" stroke-width="2.5" stroke-linecap="round" />
+            <text x="878" y="728" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 878 728)" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="11" letter-spacing="1.5" fill="rgba(249,228,231,0.55)">TOILET</text>
 
             <!-- Interactive Minimalist Guest Tables -->
             ${tableCirclesSvg}
