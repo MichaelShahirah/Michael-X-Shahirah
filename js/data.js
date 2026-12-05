@@ -115,7 +115,7 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "g55", name: "Myleesa Clara", pax: 5, tableId: "t14", group: "Groom's Side", seatNote: "Seats 6–10", dietary: "Halal" },
 
         // Table 15 (Groom Side)
-        { id: "g56", name: "Bulex Gumeb", pax: 4, tableId: "t15", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
+        { id: "g56", name: "Nenek B.", pax: 4, tableId: "t15", group: "Groom's Side", seatNote: "Seats 1–4", dietary: "Halal" },
         { id: "g57", name: "Leonard Gumeb", pax: 6, tableId: "t15", group: "Groom's Side", seatNote: "Seats 5–10", dietary: "Halal" },
 
         // Table 16
