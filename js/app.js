@@ -327,8 +327,8 @@ const BALLROOM_COORDS = {
     "t8":   { x: 565, y: 670, r: 27 },
 
     // Left Wing Column (4 evenly spaced tables)
-    "t16":  { x: 125, y: 205, r: 27 },
-    "t17":  { x: 125, y: 330, r: 27 },
+    "t16":  { x: 125, y: 155, r: 27 },
+    "t17":  { x: 125, y: 325, r: 27 },
     "t18":  { x: 125, y: 460, r: 27 },
     "t19":  { x: 125, y: 590, r: 27 }
 };
