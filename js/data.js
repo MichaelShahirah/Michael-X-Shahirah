@@ -148,7 +148,6 @@ export const DEFAULT_WEDDING_DATA = {
         { id: "s4", time: "7:10 PM - 7:15 PM", title: "Dancer Performance", desc: "Performance from Sarawak Art Legacy" },
         { id: "s5", time: "7:20 PM - 7:30 PM", title: "Slideshow", desc: "Bride and Groom Biography and Love Story" },
         { id: "s6", time: "7:30 PM - 7:40 PM", title: "Speeches", desc: "Heartfelt toasts from Groom's family." },
-        { id: "s7", time: "7:40 PM - 7:45 PM", title: "Blessing Prayer", desc: "" },
         { id: "s8", time: "7:45 PM - 7:50 PM", title: "Dinner Service", desc: "Celebratory feast served to all tables." },
         { id: "s9", time: "8:10 PM - 8:30 PM", title: "Cake Cutting & Toasting session", desc: "Ceremonial cake cutting and family toasting on the main stage." },
         { id: "s10", time: "8:30 PM - 9:00 PM", title: "Photo Session", desc: "Table-by-table stage photography : |Groom's family/siblings > Bride's family/siblings > Other guests and friends|" },
